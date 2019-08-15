@@ -21,6 +21,7 @@ Obstacles :
 - Bus
 - Bike
 - Big Stones
+- tress
 
 
 
